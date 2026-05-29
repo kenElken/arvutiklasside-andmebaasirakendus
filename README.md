@@ -52,19 +52,19 @@ $password = "";
 ## Ekraanipildid
 ### Broneeringute nimekiri
 
-![Broneeringute nimekiri](screenshots/broneeringud.png)
+![Broneeringute nimekiri](app/screenshots/broneeringud.png)
 
 ### Uue broneeringu lisamine
 
-![Uue broneeringu lisamine](screenshots/LisaUus.png)
-![Uue broneeringu lisamine](screenshots/UusLisatud.png)
+![Uue broneeringu lisamine](app/screenshots/LisaUus.png)
+![Uue broneeringu lisamine](app/screenshots/UusLisatud.png)
 ![Uue broneeringu lisamine](screenshots/TuliTabelisse.png)
 
 ### Broneeringu muutmine
 
-![Broneeringu muutmine](screenshots/Muuda.png)
-![Broneeringu muutmine](screenshots/Muudetud.png)
+![Broneeringu muutmine](app/screenshots/Muuda.png)
+![Broneeringu muutmine](app/screenshots/Muudetud.png)
 
 ### Statistikavaade
 
-![Statistika](screenshots/Statistika.png)
+![Statistika](app/screenshots/Statistika.png)
