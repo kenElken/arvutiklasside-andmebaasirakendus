@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Liina Kask",
+    "type": "teacher",
+    "email": "liina.kask@kool.ee"
+  },
+  {
+    "name": "Peeter Oja",
+    "type": "teacher",
+    "email": "peeter.oja@kool.ee"
+  },
+  {
+    "name": "Kadri Lepp",
+    "type": "teacher",
+    "email": "kadri.lepp@kool.ee"
+  },
+  {
+    "name": "TAK26",
+    "type": "group",
+    "email": null
+  },
+  {
+    "name": "IT25",
+    "type": "group",
+    "email": null
+  }
+]

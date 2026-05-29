@@ -1,0 +1,32 @@
+[
+    {
+        "classroom": "A201",
+        "location": "2. korrus",
+        "booking_count": 2,
+        "total_hours": "9.50"
+    },
+    {
+        "classroom": "B103",
+        "location": "1. korrus",
+        "booking_count": 1,
+        "total_hours": "1.50"
+    },
+    {
+        "classroom": "D112",
+        "location": "1. korrus",
+        "booking_count": 1,
+        "total_hours": "1.50"
+    },
+    {
+        "classroom": "F301",
+        "location": "3. korrus",
+        "booking_count": 1,
+        "total_hours": "1.50"
+    },
+    {
+        "classroom": "C305",
+        "location": "3. korrus",
+        "booking_count": 1,
+        "total_hours": "1.50"
+    }
+]

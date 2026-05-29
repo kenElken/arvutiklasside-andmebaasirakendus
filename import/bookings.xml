@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookings>
+    <booking>
+        <classroom>D112</classroom>
+        <user_or_group>Liina Kask</user_or_group>
+        <lesson_type>Kontoritarkvara</lesson_type>
+        <booking_date>2026-06-04</booking_date>
+        <start_time>08:30:00</start_time>
+        <end_time>10:00:00</end_time>
+        <participant_count>18</participant_count>
+        <comment>Kontoritarkvara tund</comment>
+    </booking>
+    <booking>
+        <classroom>E204</classroom>
+        <user_or_group>TAK26</user_or_group>
+        <lesson_type>Programmeerimine</lesson_type>
+        <booking_date>2026-06-05</booking_date>
+        <start_time>10:15:00</start_time>
+        <end_time>11:45:00</end_time>
+        <participant_count>21</participant_count>
+        <comment>Programmeerimise praktikum</comment>
+    </booking>
+    <booking>
+        <classroom>F301</classroom>
+        <user_or_group>Peeter Oja</user_or_group>
+        <lesson_type>Andmebaasid</lesson_type>
+        <booking_date>2026-06-06</booking_date>
+        <start_time>12:00:00</start_time>
+        <end_time>13:30:00</end_time>
+        <participant_count>19</participant_count>
+        <comment>Andmebaaside harjutustund</comment>
+    </booking>
+</bookings>
